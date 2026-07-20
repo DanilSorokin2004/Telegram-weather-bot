@@ -13,6 +13,6 @@
 git clone https://github.com/DanilSorokin2004/telegram-weather-bot.git
 cd telegram-weather-bot
 
-**## Демонстрация работы**
+## **Демонстрация работы**
 
 <img width="804" height="625" alt="image" src="https://github.com/user-attachments/assets/36e9fcbb-b6e8-4dab-a2c6-52e475bd31e6" />

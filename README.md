@@ -1,3 +1,4 @@
+<img width="1919" height="1191" alt="Screenshot From 2026-07-21 01-56-43" src="https://github.com/user-attachments/assets/18ef4951-397c-40d0-a340-12d4d30d37d1" />
 # Telegram Weather Bot
 
 Простой Telegram-бот для получения текущей погоды. Использует OpenWeatherMap API.

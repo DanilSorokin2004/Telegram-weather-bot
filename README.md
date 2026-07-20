@@ -10,5 +10,5 @@
 
 1. Клонируйте репозиторий:
 ```bash
-git clone https://github.com/ваш_ник/telegram-weather-bot.git
+git clone https://github.com/DanilSorokin2004/telegram-weather-bot.git
 cd telegram-weather-bot

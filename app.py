@@ -69,7 +69,7 @@ def send_welcome(message):
         InlineKeyboardButton('📅 прогноз в Лондоне', callback_data='forecast_London')
     )
     bot.send_message(
-        message,chat.id,
+        message.chat.id,
         '👋 Привет! Я бот погоды\n'
         'Нажим на кнопку, чтобы узнать погоду иди прогноз: \n\n'
         'Или используй команды:\n'
@@ -99,7 +99,7 @@ def forecast_command(message):
         city = message.text.split(maxsplit=1)[1]
         forecast_info = get_forecast(city)
         if forecast_info:
-            bot.reply_to(message, forecast_info, parse_mode='Markdowm')
+            bot.reply_to(message, forecast_info, parse_mode='Markdown')
         else:
             bot.reply_to(message, '❌ Город не найден. Проверьте название!')
     except IndexError:
@@ -112,7 +112,7 @@ def handle_callback(call):
     chat_id = call.message.chat.id
 
     if data.startswith('weather_'):
-        city = data.spit('_', 1)[1]
+        city = data.split('_', 1)[1]
         weather_info = get_weather(city)
         if weather_info:
             bot.send_message(chat_id, weather_info, parse_mode='Markdown')

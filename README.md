@@ -28,3 +28,5 @@
 
 
 На скриншоте видно, как бот отвечает на нажатие кнопок и показывает прогноз.
+
+[![Попробовать бота](https://img.shields.io/badge/Telegram-@Weaather_APIBOT-blue?logo=telegram)](https://t.me/Weaather_APIBOT)

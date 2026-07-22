@@ -24,6 +24,7 @@
 
 ## Демонстрация работы
 
-![Пример работы бота](https://github.com/user-attachments/assets/ваша-ссылка)
+<img width="738" height="621" alt="image" src="https://github.com/user-attachments/assets/93b0e44f-8526-49fc-86ba-f2d8fba6567a" />
+
 
 На скриншоте видно, как бот отвечает на нажатие кнопок и показывает прогноз.
